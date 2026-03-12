@@ -1,6 +1,6 @@
 
 // ⚙️ Creds In future move to ENV
-const CLIENT_ID = '242615216218-7oqfjrdn5tlvo5cd7bb78a38tu2d92f8.apps.googleusercontent.com';
+const CLIENT_ID = '709069936897-t3hh04bo2f96ai5lqsv6ddgq9chj4aj9.apps.googleusercontent.com';
 const CLIENT_SECRET = process.env.GOOGLE_SECRET || ''; // from Google Console
 const REDIRECT_URI = 'http://localhost:3000/auth/google/callback'; // or your domain
 const DEEP_LINK_URI = 'myapp://login';
@@ -22,8 +22,7 @@ module.exports = (dependencies) => {
             const ticket = await client.verifyIdToken({
                 idToken: id_token,
                 audience: [
-                "242615216218-7oqfjrdn5tlvo5cd7bb78a38tu2d92f8.apps.googleusercontent.com",
-                "242615216218-n80c6lutmujsoki0s5qbr01lf8g5vllg.apps.googleusercontent.com"
+                "709069936897-t3hh04bo2f96ai5lqsv6ddgq9chj4aj9.apps.googleusercontent.com"
             ],
             });
 

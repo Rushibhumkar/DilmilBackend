@@ -12,7 +12,7 @@ const { v4: uuidv4 } = require('uuid');
 const jwt = require('jsonwebtoken');
 
 // ⚙️ Creds In future move to ENV
-const CLIENT_ID = '242615216218-7oqfjrdn5tlvo5cd7bb78a38tu2d92f8.apps.googleusercontent.com';
+const CLIENT_ID = '709069936897-t3hh04bo2f96ai5lqsv6ddgq9chj4aj9.apps.googleusercontent.com';
 const client = new OAuth2Client(CLIENT_ID);
 
 // Function to save user image from URL to disk
@@ -111,8 +111,7 @@ module.exports = (dependencies) => {
             const ticket = await client.verifyIdToken({
                 idToken: credential,
                 audience: [
-                "242615216218-7oqfjrdn5tlvo5cd7bb78a38tu2d92f8.apps.googleusercontent.com",
-                "242615216218-n80c6lutmujsoki0s5qbr01lf8g5vllg.apps.googleusercontent.com"
+                "709069936897-t3hh04bo2f96ai5lqsv6ddgq9chj4aj9.apps.googleusercontent.com"
             ],
             });
 
